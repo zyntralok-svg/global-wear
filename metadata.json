@@ -1,0 +1,6 @@
+{
+  "name": "Globalwear",
+  "description": "Contemporary apparel and clothing storefront for Globalwear in Palavakkam and Velachery, Chennai. Direct WhatsApp ordering with online prepayment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
